@@ -21,8 +21,8 @@ static void swap_ints(int *array, size_t size, int *a, int *b)
  * lomuto_partition - Partitions a subarray using Lomuto scheme
  * @array: Full array
  * @size: Number of elements in @array
- * @low: Starting index of partition
- * @high: Ending index (pivot) of partition
+ * @lo: Starting index of partition
+ * @hi: Ending index (pivot) of partition
  *
  * Return: Final index of the pivot
  */
