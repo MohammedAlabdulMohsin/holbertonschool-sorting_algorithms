@@ -38,12 +38,12 @@ static size_t lomuto_partition(int *array, size_t size, size_t low, size_t high)
 	{
 		if (array[j] < pivot)
 		{
-			if (i != j)
+			if (i != j && array[i] != array[j])
 				swap_ints(array, size, &array[i], &array[j]);
 			i++;
 		}
 	}
-	if (i != high)
+	if (i != high && array[i] != array[high])
 		swap_ints(array, size, &array[i], &array[high]);
 
 	return (i);
